@@ -1,0 +1,13 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+TestResults/
+.dart_tool/
+build/
+.idea/
+*.iml
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+appsettings.*.local.json

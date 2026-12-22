@@ -1,0 +1,16 @@
+@SmartCare.API_HostAddress = http://localhost:5127
+
+GET {{SmartCare.API_HostAddress}}/health
+Accept: application/json
+
+###
+
+POST {{SmartCare.API_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "patient@example.com",
+  "password": "Password1!"
+}
+
+###
